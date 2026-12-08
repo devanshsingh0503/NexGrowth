@@ -1,7 +1,15 @@
 import { MetadataRoute } from 'next';
+import { blogPosts } from '@/data/blogPosts';
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const now = new Date();
+
+  const blogEntries: MetadataRoute.Sitemap = blogPosts.map((post) => ({
+    url: `https://nexgrowth.in/blog/${post.slug}`,
+    lastModified: new Date(post.isoDate),
+    changeFrequency: 'monthly',
+    priority: 0.7,
+  }));
 
   return [
     // Core Pages
@@ -18,11 +26,24 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.9,
     },
     {
+      url: 'https://nexgrowth.in/about',
+      lastModified: now,
+      changeFrequency: 'monthly',
+      priority: 0.8,
+    },
+    {
+      url: 'https://nexgrowth.in/contact',
+      lastModified: now,
+      changeFrequency: 'monthly',
+      priority: 0.85,
+    },
+    {
       url: 'https://nexgrowth.in/blog',
       lastModified: now,
       changeFrequency: 'weekly',
-      priority: 0.7,
+      priority: 0.75,
     },
+    ...blogEntries,
 
     // Commercial Services (India & Worldwide)
     {
@@ -85,16 +106,22 @@ export default function sitemap(): MetadataRoute.Sitemap {
       url: 'https://nexgrowth.in/services/web-development/ghaziabad',
       lastModified: now,
       changeFrequency: 'monthly',
-      priority: 0.8,
+      priority: 0.85,
+    },
+    {
+      url: 'https://nexgrowth.in/services/software-development/ghaziabad',
+      lastModified: now,
+      changeFrequency: 'monthly',
+      priority: 0.85,
+    },
+    {
+      url: 'https://nexgrowth.in/services/seo/ghaziabad',
+      lastModified: now,
+      changeFrequency: 'monthly',
+      priority: 0.85,
     },
     {
       url: 'https://nexgrowth.in/services/web-development/noida',
-      lastModified: now,
-      changeFrequency: 'monthly',
-      priority: 0.8,
-    },
-    {
-      url: 'https://nexgrowth.in/services/web-development/delhi',
       lastModified: now,
       changeFrequency: 'monthly',
       priority: 0.8,
@@ -106,7 +133,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.8,
     },
     {
-      url: 'https://nexgrowth.in/services/seo/ghaziabad',
+      url: 'https://nexgrowth.in/services/web-development/delhi',
       lastModified: now,
       changeFrequency: 'monthly',
       priority: 0.8,

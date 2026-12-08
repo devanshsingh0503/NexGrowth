@@ -2,32 +2,35 @@ import type { Metadata } from 'next';
 import ServicePageTemplate from '@/components/ServicePageTemplate';
 
 export const metadata: Metadata = {
-  title: 'Google Ads Agency | Expert PPC Management | NexGrowth',
-  description: 'Acquire high-intent customers with NexGrowth. As a Google Ads agency, we offer expert PPC management and Google Ads services designed to scale acquisition ROAS.',
+  title: 'Google Ads Agency | B2B PPC Management | NexGrowth',
+  description:
+    'Capture high-intent search buyers with NexGrowth. Expert Google Ads campaigns, negative keyword sculpting, conversion tracking & high-ROAS landing pages.',
   alternates: {
     canonical: 'https://nexgrowth.in/services/google-ads',
   },
   openGraph: {
-    title: 'Google Ads Agency | Expert PPC Management | NexGrowth',
-    description: 'Acquire high-intent customers with NexGrowth. As a Google Ads agency, we offer expert PPC management and Google Ads services designed to scale acquisition ROAS.',
+    title: 'Google Ads Agency | B2B PPC Management | NexGrowth',
+    description:
+      'Capture high-intent search buyers with NexGrowth. Expert Google Ads campaigns, negative keyword sculpting, conversion tracking & high-ROAS landing pages.',
     url: 'https://nexgrowth.in/services/google-ads',
     siteName: 'NexGrowth',
     images: [
       {
-        url: '/icon.png',
-        width: 512,
-        height: 512,
+        url: '/og-image.png',
+        width: 1200,
+        height: 630,
         alt: 'Google Ads Agency Services',
       },
     ],
-    locale: 'en_US',
+    locale: 'en_IN',
     type: 'website',
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Google Ads Agency | Expert PPC Management | NexGrowth',
-    description: 'Acquire high-intent customers with NexGrowth. As a Google Ads agency, we offer expert PPC management and Google Ads services designed to scale acquisition ROAS.',
-    images: ['/icon.png'],
+    title: 'Google Ads Agency | B2B PPC Management | NexGrowth',
+    description:
+      'Acquire high-intent customers with NexGrowth Google Ads management and custom PPC landing pages.',
+    images: ['/og-image.png'],
     creator: '@nexgrowth',
   },
 };

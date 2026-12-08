@@ -2,8 +2,9 @@ import type { Metadata } from 'next';
 import ServicePageTemplate from '@/components/ServicePageTemplate';
 
 export const metadata: Metadata = {
-  title: 'Landing Page Design and Development Agency in India | NexGrowth',
-  description: 'High-converting landing page design and development agency in India. Next.js engineered landing pages with lightning-fast load times, persuasive copy, and high ROAS for Google & Meta Ads.',
+  title: 'Landing Page Design & Development Agency | NexGrowth',
+  description:
+    'High-converting Next.js landing pages built for Google & Meta Ads. Lightning-fast speed, persuasive copy, CRM webhooks, and full GA4/CAPI tracking.',
   alternates: {
     canonical: 'https://nexgrowth.in/services/landing-page-development',
   },
@@ -15,13 +16,20 @@ export const metadata: Metadata = {
     'Landing page development Delhi NCR Noida Ghaziabad',
   ],
   openGraph: {
-    title: 'Landing Page Design and Development Agency in India | NexGrowth',
+    title: 'Landing Page Design & Development Agency | NexGrowth',
     description: 'Bespoke high-converting landing pages engineered for paid ads, SaaS signups, and enterprise lead generation.',
     url: 'https://nexgrowth.in/services/landing-page-development',
     siteName: 'NexGrowth',
-    images: [{ url: '/icon.png', width: 512, height: 512, alt: 'Landing Page Design Agency India' }],
+    images: [{ url: '/og-image.png', width: 1200, height: 630, alt: 'Landing Page Design Agency India' }],
     locale: 'en_IN',
     type: 'website',
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Landing Page Design & Development Agency | NexGrowth',
+    description: 'Fast Next.js landing pages engineered for higher PPC & Meta Ads conversion rates.',
+    images: ['/og-image.png'],
+    creator: '@nexgrowth',
   },
 };
 
@@ -80,6 +88,20 @@ export default function LandingPageDevelopmentPage() {
           }),
         }}
       />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify({
+            '@context': 'https://schema.org',
+            '@type': 'FAQPage',
+            mainEntity: faqs.map((faq) => ({
+              '@type': 'Question',
+              name: faq.q,
+              acceptedAnswer: { '@type': 'Answer', text: faq.a },
+            })),
+          }),
+        }}
+      />
     </>
   );
 
@@ -135,7 +157,7 @@ export default function LandingPageDevelopmentPage() {
         title: 'Stop wasting ad spend on low-converting pages.',
         desc: 'Let our team build a high-performance landing page tailored to your paid advertising campaign.',
         buttonText: 'Discuss Your Landing Page',
-        buttonHref: '#contact',
+        buttonHref: '/contact',
       }}
       techTitle="Modern Technology Stack"
       techIntro="Built with enterprise-grade web frameworks that outperform WordPress page builders."
@@ -156,7 +178,7 @@ export default function LandingPageDevelopmentPage() {
         title: 'Ready for a landing page that actually converts?',
         desc: 'Contact our team for a fast 15-minute consultation to review your campaign and get a tailored project proposal.',
         buttonText: 'Get Landing Page Proposal',
-        buttonHref: '#contact',
+        buttonHref: '/contact',
       }}
       schemaScripts={schemaScripts}
     />

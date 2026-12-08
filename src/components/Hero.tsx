@@ -226,10 +226,10 @@ export default function Hero() {
           }}
         >
           <div style={{ overflow: 'hidden' }}>
-            <span style={{ display: 'inline-block' }}>YOUR PRODUCT,</span>
+            <span style={{ display: 'inline-block' }}>YOUR PRODUCT,{' '}</span>
           </div>
           <div style={{ overflow: 'hidden' }}>
-            <span style={{ display: 'inline-block' }}>FINALLY</span>
+            <span style={{ display: 'inline-block' }}>FINALLY{' '}</span>
           </div>
           <div style={{ overflow: 'hidden' }}>
             <span style={{ display: 'inline-block' }}>IN FLOW.</span>

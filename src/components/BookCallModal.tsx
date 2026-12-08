@@ -1,6 +1,7 @@
 'use client';
 
 import { useState, useEffect } from 'react';
+import { trackEvent } from '@/lib/analytics';
 
 interface BookCallModalProps {
   isOpen?: boolean;
@@ -70,6 +71,7 @@ export default function BookCallModal({ isOpen: controlledIsOpen, onClose: contr
         throw new Error(data.error || 'Failed to request call.');
       }
 
+      trackEvent('book_call_submit', { method: 'discovery_modal' });
       setSubmitted(true);
     } catch (err: any) {
       setError(err.message || 'Something went wrong. Please try again.');

@@ -2,32 +2,35 @@ import type { Metadata } from 'next';
 import ServicePageTemplate from '@/components/ServicePageTemplate';
 
 export const metadata: Metadata = {
-  title: 'Software Development Company | Custom Web Apps | NexGrowth',
-  description: 'Get scalable software solutions built by NexGrowth, a leading software development company. We design fast, secure web applications and custom SaaS dashboards.',
+  title: 'Custom Software & SaaS Development Company | NexGrowth',
+  description:
+    'Build scalable SaaS platforms, B2B client portals, and custom operational dashboards with NexGrowth. Full IP ownership and modern cloud architecture.',
   alternates: {
     canonical: 'https://nexgrowth.in/services/software-development',
   },
   openGraph: {
-    title: 'Software Development Company | Custom Web Apps | NexGrowth',
-    description: 'Get scalable software solutions built by NexGrowth, a leading software development company. We design fast, secure web applications and custom SaaS dashboards.',
+    title: 'Custom Software & SaaS Development Company | NexGrowth',
+    description:
+      'Build scalable SaaS platforms, B2B client portals, and custom operational dashboards with NexGrowth. Full IP ownership and modern cloud architecture.',
     url: 'https://nexgrowth.in/services/software-development',
     siteName: 'NexGrowth',
     images: [
       {
-        url: '/icon.png',
-        width: 512,
-        height: 512,
+        url: '/og-image.png',
+        width: 1200,
+        height: 630,
         alt: 'B2B Custom Software Development Company',
       },
     ],
-    locale: 'en_US',
+    locale: 'en_IN',
     type: 'website',
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Software Development Company | Custom Web Apps | NexGrowth',
-    description: 'Get scalable software solutions built by NexGrowth, a leading software development company. We design fast, secure web applications and custom SaaS dashboards.',
-    images: ['/icon.png'],
+    title: 'Custom Software & SaaS Development Company | NexGrowth',
+    description:
+      'Build scalable SaaS platforms, B2B client portals, and custom operational dashboards with NexGrowth.',
+    images: ['/og-image.png'],
     creator: '@nexgrowth',
   },
 };

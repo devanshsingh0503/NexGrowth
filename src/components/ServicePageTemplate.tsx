@@ -58,9 +58,9 @@ export default function ServicePageTemplate({
   title,
   subtitle,
   primaryCtaText = 'Get Custom Quote',
-  primaryCtaHref = '/#contact',
+  primaryCtaHref = '/contact',
   secondaryCtaText = 'Talk To Expert',
-  secondaryCtaHref = '/#contact',
+  secondaryCtaHref = '/contact',
   whyChooseTitle = 'Why Choose NexGrowth',
   whyChooseContent,
   servicesTitle = 'Services Overview',
@@ -427,7 +427,7 @@ export default function ServicePageTemplate({
               >
                 {midPageCta.desc}
               </p>
-              <Link href={midPageCta.buttonHref || '/#contact'} className="btn-primary-lime">
+              <Link href={midPageCta.buttonHref || '/contact'} className="btn-primary-lime">
                 {midPageCta.buttonText} →
               </Link>
             </div>
@@ -674,7 +674,7 @@ export default function ServicePageTemplate({
               >
                 {bottomCta.desc}
               </p>
-              <Link href={bottomCta.buttonHref || '/#contact'} className="btn-primary-lime">
+              <Link href={bottomCta.buttonHref || '/contact'} className="btn-primary-lime">
                 {bottomCta.buttonText} →
               </Link>
             </div>

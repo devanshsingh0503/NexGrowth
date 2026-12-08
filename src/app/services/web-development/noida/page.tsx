@@ -2,32 +2,35 @@ import type { Metadata } from 'next';
 import ServicePageTemplate from '@/components/ServicePageTemplate';
 
 export const metadata: Metadata = {
-  title: 'Website Development Company in Noida | Custom Design | NexGrowth',
-  description: 'Looking for a website development company in Noida? NexGrowth designs fast, SEO-friendly, responsive websites for startups and corporates in Sector 62 and 125.',
+  title: 'Website Development Company in Noida | NexGrowth',
+  description:
+    'Fast, SEO-ready Next.js websites for startups and IT firms in Noida Sector 62, Sector 125 & Expressway. Custom UX built for B2B conversions.',
   alternates: {
     canonical: 'https://nexgrowth.in/services/web-development/noida',
   },
   openGraph: {
-    title: 'Website Development Company in Noida | Custom Design | NexGrowth',
-    description: 'Looking for a website development company in Noida? NexGrowth designs fast, SEO-friendly, responsive websites for startups and corporates in Sector 62 and 125.',
+    title: 'Website Development Company in Noida | NexGrowth',
+    description:
+      'Fast, SEO-ready Next.js websites for startups and IT firms in Noida Sector 62, Sector 125 & Expressway. Custom UX built for B2B conversions.',
     url: 'https://nexgrowth.in/services/web-development/noida',
     siteName: 'NexGrowth',
     images: [
       {
-        url: '/icon.png',
-        width: 512,
-        height: 512,
+        url: '/og-image.png',
+        width: 1200,
+        height: 630,
         alt: 'Website Development Company in Noida',
       },
     ],
-    locale: 'en_US',
+    locale: 'en_IN',
     type: 'website',
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Website Development Company in Noida | Custom Design | NexGrowth',
-    description: 'Looking for a website development company in Noida? NexGrowth designs fast, SEO-friendly, responsive websites for startups and corporates in Sector 62 and 125.',
-    images: ['/icon.png'],
+    title: 'Website Development Company in Noida | NexGrowth',
+    description:
+      'Custom Next.js websites for Noida startups and B2B companies engineered for speed & search rankings.',
+    images: ['/og-image.png'],
     creator: '@nexgrowth',
   },
 };
@@ -89,11 +92,13 @@ export default function NoidaWebDevelopmentPage() {
             '@type': 'Service',
             serviceType: 'Website Development Services in Noida',
             provider: {
-              '@type': 'LocalBusiness',
-              name: 'NexGrowth Noida',
-              url: 'https://nexgrowth.in/services/web-development/noida',
+              '@type': 'ProfessionalService',
+              name: 'NexGrowth',
+              url: 'https://nexgrowth.in',
+              telephone: '+918052731617',
+              email: 'devanshnexgrowth@gmail.com',
             },
-            areaServed: 'Noida, Uttar Pradesh, India',
+            areaServed: ['Noida', 'Greater Noida', 'Sector 62 Noida', 'Sector 125 Noida', 'Delhi NCR'],
             hasOfferCatalog: {
               '@type': 'OfferCatalog',
               name: 'Noida Website Development',
@@ -150,10 +155,10 @@ export default function NoidaWebDevelopmentPage() {
       whyChooseContent={
         <>
           <p style={{ marginBottom: '1.25rem' }}>
-            Noida has evolved into a powerhouse for technology startups and enterprise software firms, particularly around Sector 62, Sector 125, and Film City. To stand out in this competitive landscape, your business website needs superior speed, custom branding, and responsive configurations.
+            Noida has evolved into a powerhouse for technology startups, SaaS ventures, and enterprise consulting firms across Sector 62, Sector 63, Sector 125, and the Noida Expressway. In this competitive market, generic templates fail to differentiate technical brands or convert demanding B2B buyers.
           </p>
           <p>
-            Unlike template-based web agencies, we engineer every layout using clean React code and Next.js protocols. This delivers near-instant load speeds that capture search bots and retain high-value prospects.
+            Unlike template-based agencies, NexGrowth engineers every platform with clean React, Next.js, and TypeScript—delivering rapid page loads, structured technical SEO, and seamless CRM integration. Need deeper backend workflows? Explore our <a href="/services/software-development/noida" style={{ textDecoration: 'underline', fontWeight: 600 }}>Noida software development</a> and <a href="/services/landing-page-development" style={{ textDecoration: 'underline', fontWeight: 600 }}>high-converting landing page engineering</a>.
           </p>
         </>
       }

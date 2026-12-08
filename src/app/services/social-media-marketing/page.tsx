@@ -2,32 +2,35 @@ import type { Metadata } from 'next';
 import ServicePageTemplate from '@/components/ServicePageTemplate';
 
 export const metadata: Metadata = {
-  title: 'Social Media Marketing Agency | SMM Services | NexGrowth',
-  description: 'Scale SMM content calendar campaigns with NexGrowth. As a leading social media marketing agency, we offer expert content creation and organic growth services.',
+  title: 'Social Media Marketing & Care Agency | NexGrowth',
+  description:
+    'Build B2B brand authority with consistent content systems, organic social strategy, and ongoing website reliability management from NexGrowth.',
   alternates: {
     canonical: 'https://nexgrowth.in/services/social-media-marketing',
   },
   openGraph: {
-    title: 'Social Media Marketing Agency | SMM Services | NexGrowth',
-    description: 'Scale SMM content calendar campaigns with NexGrowth. As a leading social media marketing agency, we offer expert content creation and organic growth services.',
+    title: 'Social Media Marketing & Care Agency | NexGrowth',
+    description:
+      'Build B2B brand authority with consistent content systems, organic social strategy, and ongoing website reliability management from NexGrowth.',
     url: 'https://nexgrowth.in/services/social-media-marketing',
     siteName: 'NexGrowth',
     images: [
       {
-        url: '/icon.png',
-        width: 512,
-        height: 512,
+        url: '/og-image.png',
+        width: 1200,
+        height: 630,
         alt: 'Social Media Marketing SMM Agency Services',
       },
     ],
-    locale: 'en_US',
+    locale: 'en_IN',
     type: 'website',
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Social Media Marketing Agency | SMM Services | NexGrowth',
-    description: 'Scale SMM content calendar campaigns with NexGrowth. As a leading social media marketing agency, we offer expert content creation and organic growth services.',
-    images: ['/icon.png'],
+    title: 'Social Media Marketing & Care Agency | NexGrowth',
+    description:
+      'B2B content systems, organic social growth, and platform reliability management from NexGrowth.',
+    images: ['/og-image.png'],
     creator: '@nexgrowth',
   },
 };

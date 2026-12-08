@@ -16,41 +16,44 @@ import Footer from '@/components/Footer';
 import BookCallModal from '@/components/BookCallModal';
 
 export const metadata: Metadata = {
-  title: 'NexGrowth | B2B Custom Website & Software Development Services',
-  description: "At NexGrowth, we design and develop custom websites, web applications, and software platforms that help businesses acquire users, streamline operations, and scale with confidence.",
+  title: 'NexGrowth | B2B Web & Software Development Agency India',
+  description:
+    'Custom B2B websites, Next.js web applications, SaaS dashboards & technical SEO engineered for speed, conversions, and scale in Delhi NCR & India.',
   alternates: {
     canonical: 'https://nexgrowth.in',
   },
   keywords: [
     'B2B website development',
-    'custom software engineering',
-    'enterprise dashboards',
-    'SaaS web applications',
-    'responsive web design',
-    'SEO optimization agency',
-    'NexGrowth services'
+    'website development company in Ghaziabad',
+    'custom software development Delhi NCR',
+    'Next.js web application development',
+    'SaaS dashboard development India',
+    'technical SEO agency India',
+    'NexGrowth',
   ],
   openGraph: {
-    title: 'NexGrowth | B2B Custom Website & Software Development Services',
-    description: "At NexGrowth, we design and develop custom websites, web applications, and software platforms that help businesses acquire users, streamline operations, and scale with confidence.",
+    title: 'NexGrowth | B2B Web & Software Development Agency India',
+    description:
+      'Custom B2B websites, Next.js web applications, SaaS dashboards & technical SEO engineered for speed, conversions, and scale in Delhi NCR & India.',
     url: 'https://nexgrowth.in',
     siteName: 'NexGrowth',
     images: [
       {
-        url: '/icon.png',
-        width: 512,
-        height: 512,
-        alt: 'NexGrowth B2B Custom Website & Software Development Services',
+        url: '/og-image.png',
+        width: 1200,
+        height: 630,
+        alt: 'NexGrowth B2B Custom Website & Software Development Agency',
       },
     ],
-    locale: 'en_US',
+    locale: 'en_IN',
     type: 'website',
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'NexGrowth | B2B Custom Website & Software Development Services',
-    description: "At NexGrowth, we design and develop custom websites, web applications, and software platforms that help businesses acquire users, streamline operations, and scale with confidence.",
-    images: ['/icon.png'],
+    title: 'NexGrowth | B2B Web & Software Development Agency India',
+    description:
+      'Custom B2B websites, Next.js web applications, SaaS dashboards & technical SEO engineered for speed, conversions, and scale.',
+    images: ['/og-image.png'],
     creator: '@nexgrowth',
   },
   robots: {
@@ -95,7 +98,7 @@ export default function Page() {
                 'https://twitter.com/nexgrowth',
                 'https://instagram.com/nexgrowth',
               ],
-              areaServed: 'Worldwide',
+              areaServed: ['Ghaziabad', 'Noida', 'Delhi NCR', 'India', 'Worldwide'],
               aggregateRating: {
                 '@type': 'AggregateRating',
                 ratingValue: '5',

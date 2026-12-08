@@ -2,8 +2,9 @@ import type { Metadata } from 'next';
 import ServicePageTemplate from '@/components/ServicePageTemplate';
 
 export const metadata: Metadata = {
-  title: 'Software Development Company in Noida | Custom SaaS & Web Apps | NexGrowth',
-  description: 'Top-rated custom software development company in Noida Sector 62 & Delhi NCR. We engineer scalable SaaS platforms, client portals, enterprise dashboards, and custom APIs.',
+  title: 'Software Development Company in Noida | NexGrowth',
+  description:
+    'Custom SaaS engineering, enterprise dashboards, and scalable cloud APIs for Noida & Delhi NCR tech companies. Agile sprints with full IP transfer.',
   alternates: {
     canonical: 'https://nexgrowth.in/services/software-development/noida',
   },
@@ -19,9 +20,16 @@ export const metadata: Metadata = {
     description: 'Custom software, SaaS platforms, and enterprise web applications engineered in Noida and Delhi NCR.',
     url: 'https://nexgrowth.in/services/software-development/noida',
     siteName: 'NexGrowth',
-    images: [{ url: '/icon.png', width: 512, height: 512, alt: 'Software Development Company Noida' }],
+    images: [{ url: '/og-image.png', width: 1200, height: 630, alt: 'Software Development Company Noida' }],
     locale: 'en_IN',
     type: 'website',
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Software Development Company in Noida | NexGrowth',
+    description: 'Scalable SaaS platforms, client portals & cloud software engineered for Noida businesses.',
+    images: ['/og-image.png'],
+    creator: '@nexgrowth',
   },
 };
 
@@ -70,20 +78,28 @@ export default function NoidaSoftwareDevelopmentPage() {
             '@type': 'Service',
             serviceType: 'Custom Software Development Services in Noida',
             provider: {
-              '@type': 'LocalBusiness',
-              name: 'NexGrowth Noida',
-              url: 'https://nexgrowth.in/services/software-development/noida',
+              '@type': 'ProfessionalService',
+              name: 'NexGrowth',
+              url: 'https://nexgrowth.in',
               telephone: '+918052731617',
               email: 'devanshnexgrowth@gmail.com',
-              address: {
-                '@type': 'PostalAddress',
-                addressLocality: 'Noida',
-                addressRegion: 'Uttar Pradesh',
-                addressCountry: 'IN',
-              },
             },
             areaServed: ['Noida', 'Greater Noida', 'Sector 62 Noida', 'Sector 18 Noida', 'Delhi NCR'],
             description: 'Custom software engineering, SaaS platform development, and cloud web applications in Noida, Uttar Pradesh.',
+          }),
+        }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify({
+            '@context': 'https://schema.org',
+            '@type': 'FAQPage',
+            mainEntity: faqs.map((faq) => ({
+              '@type': 'Question',
+              name: faq.q,
+              acceptedAnswer: { '@type': 'Answer', text: faq.a },
+            })),
           }),
         }}
       />
@@ -143,7 +159,7 @@ export default function NoidaSoftwareDevelopmentPage() {
         title: 'Have a software project in mind in Noida or Delhi NCR?',
         desc: 'Consult directly with our engineering team to review your technical specs and get an accurate architectural estimate.',
         buttonText: 'Schedule Engineering Call',
-        buttonHref: '#contact',
+        buttonHref: '/contact',
       }}
       techTitle="Modern Technology Architecture"
       techIntro="Proven technologies selected for performance, security, and developer ecosystem longevity."
@@ -164,7 +180,7 @@ export default function NoidaSoftwareDevelopmentPage() {
         title: 'Ready to build custom software that scales?',
         desc: 'Partner with NexGrowth for reliable software engineering. Request a free discovery session with our technical leads.',
         buttonText: 'Request Technical Consultation',
-        buttonHref: '#contact',
+        buttonHref: '/contact',
       }}
       schemaScripts={schemaScripts}
     />

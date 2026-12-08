@@ -2,8 +2,9 @@ import type { Metadata } from 'next';
 import ServicePageTemplate from '@/components/ServicePageTemplate';
 
 export const metadata: Metadata = {
-  title: 'Shopify Website Development Company in India | E-Commerce Stores | NexGrowth',
-  description: 'Custom Shopify and e-commerce website development company in India. High-converting Shopify stores, theme customizations, checkout optimization, and API integrations.',
+  title: 'Shopify Website Development Company India | NexGrowth',
+  description:
+    'Custom Shopify themes, headless Next.js commerce, Razorpay/UPI setup & conversion optimization built to scale Indian & global D2C/B2B stores.',
   alternates: {
     canonical: 'https://nexgrowth.in/services/shopify-development',
   },
@@ -15,13 +16,20 @@ export const metadata: Metadata = {
     'Ecommerce web development Ghaziabad Noida',
   ],
   openGraph: {
-    title: 'Shopify Website Development Company in India | NexGrowth',
+    title: 'Shopify Website Development Company India | NexGrowth',
     description: 'Custom Shopify and e-commerce website development company in India. Engineered for high ROAS and seamless checkout.',
     url: 'https://nexgrowth.in/services/shopify-development',
     siteName: 'NexGrowth',
-    images: [{ url: '/icon.png', width: 512, height: 512, alt: 'Shopify Development Company India' }],
+    images: [{ url: '/og-image.png', width: 1200, height: 630, alt: 'Shopify Development Company India' }],
     locale: 'en_IN',
     type: 'website',
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Shopify Website Development Company India | NexGrowth',
+    description: 'Custom Shopify storefronts, headless Next.js commerce & checkout optimization in India.',
+    images: ['/og-image.png'],
+    creator: '@nexgrowth',
   },
 };
 
@@ -80,6 +88,20 @@ export default function ShopifyDevelopmentPage() {
           }),
         }}
       />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify({
+            '@context': 'https://schema.org',
+            '@type': 'FAQPage',
+            mainEntity: faqs.map((faq) => ({
+              '@type': 'Question',
+              name: faq.q,
+              acceptedAnswer: { '@type': 'Answer', text: faq.a },
+            })),
+          }),
+        }}
+      />
     </>
   );
 
@@ -135,7 +157,7 @@ export default function ShopifyDevelopmentPage() {
         title: 'Ready to build a high-converting Shopify store?',
         desc: 'Schedule a free consultation with our e-commerce engineering team to discuss your catalog and conversion goals.',
         buttonText: 'Book E-Commerce Call',
-        buttonHref: '#contact',
+        buttonHref: '/contact',
       }}
       techTitle="E-Commerce Stack & Integrations"
       techIntro="We leverage modern commerce toolkits engineered for reliability and high uptime."
@@ -156,7 +178,7 @@ export default function ShopifyDevelopmentPage() {
         title: 'Let’s engineer your Shopify store.',
         desc: 'Speak with our technical leads to architect a custom e-commerce solution that scales with your growth.',
         buttonText: 'Request Custom Proposal',
-        buttonHref: '#contact',
+        buttonHref: '/contact',
       }}
       schemaScripts={schemaScripts}
     />

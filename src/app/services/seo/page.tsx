@@ -2,32 +2,35 @@ import type { Metadata } from 'next';
 import ServicePageTemplate from '@/components/ServicePageTemplate';
 
 export const metadata: Metadata = {
-  title: 'Technical SEO Services | SEO Agency Company | NexGrowth',
-  description: 'Grow organic search visibility with NexGrowth. Our SEO agency delivers expert technical SEO services, on-page optimization, and audits that increase site rankings.',
+  title: 'Technical SEO Services & Audit Agency | NexGrowth',
+  description:
+    'Grow organic pipeline with NexGrowth. Comprehensive technical SEO audits, Next.js schema architecture, Core Web Vitals tuning, and B2B content strategy.',
   alternates: {
     canonical: 'https://nexgrowth.in/services/seo',
   },
   openGraph: {
-    title: 'Technical SEO Services | SEO Agency Company | NexGrowth',
-    description: 'Grow organic search visibility with NexGrowth. Our SEO agency delivers expert technical SEO services, on-page optimization, and audits that increase site rankings.',
+    title: 'Technical SEO Services & Audit Agency | NexGrowth',
+    description:
+      'Grow organic pipeline with NexGrowth. Comprehensive technical SEO audits, Next.js schema architecture, Core Web Vitals tuning, and B2B content strategy.',
     url: 'https://nexgrowth.in/services/seo',
     siteName: 'NexGrowth',
     images: [
       {
-        url: '/icon.png',
-        width: 512,
-        height: 512,
+        url: '/og-image.png',
+        width: 1200,
+        height: 630,
         alt: 'NexGrowth Technical SEO Services',
       },
     ],
-    locale: 'en_US',
+    locale: 'en_IN',
     type: 'website',
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Technical SEO Services | SEO Agency Company | NexGrowth',
-    description: 'Grow organic search visibility with NexGrowth. Our SEO agency delivers expert technical SEO services, on-page optimization, and audits that increase site rankings.',
-    images: ['/icon.png'],
+    title: 'Technical SEO Services & Audit Agency | NexGrowth',
+    description:
+      'Grow organic search visibility with technical SEO audits, structured data, and Core Web Vitals optimization.',
+    images: ['/og-image.png'],
     creator: '@nexgrowth',
   },
 };

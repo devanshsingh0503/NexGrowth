@@ -2,32 +2,35 @@ import type { Metadata } from 'next';
 import ServicePageTemplate from '@/components/ServicePageTemplate';
 
 export const metadata: Metadata = {
-  title: 'Website Development Company in Delhi | Custom Web Design | NexGrowth',
-  description: 'Looking for a website development company in Delhi? NexGrowth builds fast, responsive, and SEO-friendly websites for enterprises in CP, Okhla, and Saket.',
+  title: 'Website Development Company in Delhi NCR | NexGrowth',
+  description:
+    'B2B custom websites and Next.js web platforms for Delhi enterprises across Connaught Place, Okhla & Saket. Fast load speeds & SEO precision.',
   alternates: {
     canonical: 'https://nexgrowth.in/services/web-development/delhi',
   },
   openGraph: {
-    title: 'Website Development Company in Delhi | Custom Web Design | NexGrowth',
-    description: 'Looking for a website development company in Delhi? NexGrowth builds fast, responsive, and SEO-friendly websites for enterprises in CP, Okhla, and Saket.',
+    title: 'Website Development Company in Delhi NCR | NexGrowth',
+    description:
+      'B2B custom websites and Next.js web platforms for Delhi enterprises across Connaught Place, Okhla & Saket. Fast load speeds & SEO precision.',
     url: 'https://nexgrowth.in/services/web-development/delhi',
     siteName: 'NexGrowth',
     images: [
       {
-        url: '/icon.png',
-        width: 512,
-        height: 512,
-        alt: 'Website Development Company in Delhi',
+        url: '/og-image.png',
+        width: 1200,
+        height: 630,
+        alt: 'Website Development Company in Delhi NCR',
       },
     ],
-    locale: 'en_US',
+    locale: 'en_IN',
     type: 'website',
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Website Development Company in Delhi | Custom Web Design | NexGrowth',
-    description: 'Looking for a website development company in Delhi? NexGrowth builds fast, responsive, and SEO-friendly websites for enterprises in CP, Okhla, and Saket.',
-    images: ['/icon.png'],
+    title: 'Website Development Company in Delhi NCR | NexGrowth',
+    description:
+      'Custom Next.js websites and B2B platforms built for Delhi NCR companies by NexGrowth.',
+    images: ['/og-image.png'],
     creator: '@nexgrowth',
   },
 };
@@ -89,11 +92,13 @@ export default function DelhiWebDevelopmentPage() {
             '@type': 'Service',
             serviceType: 'Website Development Services in Delhi',
             provider: {
-              '@type': 'LocalBusiness',
-              name: 'NexGrowth Delhi',
-              url: 'https://nexgrowth.in/services/web-development/delhi',
+              '@type': 'ProfessionalService',
+              name: 'NexGrowth',
+              url: 'https://nexgrowth.in',
+              telephone: '+918052731617',
+              email: 'devanshnexgrowth@gmail.com',
             },
-            areaServed: 'Delhi, India',
+            areaServed: ['New Delhi', 'Delhi NCR', 'Connaught Place', 'Okhla', 'Saket', 'Gurugram'],
             hasOfferCatalog: {
               '@type': 'OfferCatalog',
               name: 'Delhi Website Development',
@@ -150,10 +155,10 @@ export default function DelhiWebDevelopmentPage() {
       whyChooseContent={
         <>
           <p style={{ marginBottom: '1.25rem' }}>
-            Delhi serves as the corporate nerve center of the nation. Businesses in Connaught Place (CP) and Saket require high-end, bespoke web designs to build trust with enterprise clients. At the same time, logistics and D2C brands in Okhla demand rapid database portals.
+            Delhi serves as a major corporate and commercial hub across Connaught Place (CP), Okhla Industrial Estate, Nehru Place, and Saket. B2B companies and D2C brands operating in Delhi NCR require fast, authoritative websites that build immediate buyer confidence and rank cleanly in competitive national searches.
           </p>
           <p>
-            NexGrowth delivers by building custom portals rather than utilizing sluggish page-builder plugins. We code in clean Next.js, giving you high Lighthouse scores and superior search indexing out of the box.
+            NexGrowth builds custom websites in Next.js and React instead of fragile WordPress plugin stacks—giving you strong Lighthouse scores, crisp mobile UX, and structured technical SEO out of the box. Pair your build with our <a href="/services/website-redesign" style={{ textDecoration: 'underline', fontWeight: 600 }}>website redesign &amp; migration</a> or <a href="/services/seo" style={{ textDecoration: 'underline', fontWeight: 600 }}>B2B technical SEO services</a>.
           </p>
         </>
       }

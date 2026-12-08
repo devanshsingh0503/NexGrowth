@@ -2,32 +2,35 @@ import type { Metadata } from 'next';
 import ServicePageTemplate from '@/components/ServicePageTemplate';
 
 export const metadata: Metadata = {
-  title: 'Website Development Company | Custom Web Design | NexGrowth',
-  description: 'Looking for a website development company? NexGrowth builds custom, high-converting websites designed to scale. Fast, SEO-optimized, and responsive.',
+  title: 'Custom Website Development Company India | NexGrowth',
+  description:
+    'NexGrowth engineers fast, responsive, SEO-ready websites using Next.js and React. Built for B2B lead generation, Core Web Vitals 95+, and scale.',
   alternates: {
     canonical: 'https://nexgrowth.in/services/web-development',
   },
   openGraph: {
-    title: 'Website Development Company | Custom Web Design | NexGrowth',
-    description: 'Looking for a website development company? NexGrowth builds custom, high-converting websites designed to scale. Fast, SEO-optimized, and responsive.',
+    title: 'Custom Website Development Company India | NexGrowth',
+    description:
+      'NexGrowth engineers fast, responsive, SEO-ready websites using Next.js and React. Built for B2B lead generation, Core Web Vitals 95+, and scale.',
     url: 'https://nexgrowth.in/services/web-development',
     siteName: 'NexGrowth',
     images: [
       {
-        url: '/icon.png',
-        width: 512,
-        height: 512,
+        url: '/og-image.png',
+        width: 1200,
+        height: 630,
         alt: 'B2B Custom Website Development Company',
       },
     ],
-    locale: 'en_US',
+    locale: 'en_IN',
     type: 'website',
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Website Development Company | Custom Web Design | NexGrowth',
-    description: 'Looking for a website development company? NexGrowth builds custom, high-converting websites designed to scale. Fast, SEO-optimized, and responsive.',
-    images: ['/icon.png'],
+    title: 'Custom Website Development Company India | NexGrowth',
+    description:
+      'NexGrowth engineers fast, responsive, SEO-ready websites using Next.js and React. Built for B2B lead generation and scale.',
+    images: ['/og-image.png'],
     creator: '@nexgrowth',
   },
 };

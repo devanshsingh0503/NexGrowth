@@ -2,32 +2,35 @@ import type { Metadata } from 'next';
 import ServicePageTemplate from '@/components/ServicePageTemplate';
 
 export const metadata: Metadata = {
-  title: 'Website Development Company in Lucknow | Custom Web Design | NexGrowth',
-  description: 'Looking for a website development company in Lucknow? NexGrowth designs fast, SEO-friendly, responsive websites for startups in Gomti Nagar and Hazratganj.',
+  title: 'Website Development Company in Lucknow | NexGrowth',
+  description:
+    'Modern, fast-loading Next.js websites for businesses and startups in Gomti Nagar & Hazratganj, Lucknow. Engineered for mobile speed & local SEO.',
   alternates: {
     canonical: 'https://nexgrowth.in/services/web-development/lucknow',
   },
   openGraph: {
-    title: 'Website Development Company in Lucknow | Custom Web Design | NexGrowth',
-    description: 'Looking for a website development company in Lucknow? NexGrowth designs fast, SEO-friendly, responsive websites for startups in Gomti Nagar and Hazratganj.',
+    title: 'Website Development Company in Lucknow | NexGrowth',
+    description:
+      'Modern, fast-loading Next.js websites for businesses and startups in Gomti Nagar & Hazratganj, Lucknow. Engineered for mobile speed & local SEO.',
     url: 'https://nexgrowth.in/services/web-development/lucknow',
     siteName: 'NexGrowth',
     images: [
       {
-        url: '/icon.png',
-        width: 512,
-        height: 512,
+        url: '/og-image.png',
+        width: 1200,
+        height: 630,
         alt: 'Website Development Company in Lucknow',
       },
     ],
-    locale: 'en_US',
+    locale: 'en_IN',
     type: 'website',
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Website Development Company in Lucknow | Custom Web Design | NexGrowth',
-    description: 'Looking for a website development company in Lucknow? NexGrowth designs fast, SEO-friendly, responsive websites for startups in Gomti Nagar and Hazratganj.',
-    images: ['/icon.png'],
+    title: 'Website Development Company in Lucknow | NexGrowth',
+    description:
+      'Custom Next.js websites and responsive web portals for startups & businesses in Lucknow.',
+    images: ['/og-image.png'],
     creator: '@nexgrowth',
   },
 };
@@ -89,11 +92,13 @@ export default function LucknowWebDevelopmentPage() {
             '@type': 'Service',
             serviceType: 'Website Development Services in Lucknow',
             provider: {
-              '@type': 'LocalBusiness',
-              name: 'NexGrowth Lucknow',
-              url: 'https://nexgrowth.in/services/web-development/lucknow',
+              '@type': 'ProfessionalService',
+              name: 'NexGrowth',
+              url: 'https://nexgrowth.in',
+              telephone: '+918052731617',
+              email: 'devanshnexgrowth@gmail.com',
             },
-            areaServed: 'Lucknow, Uttar Pradesh, India',
+            areaServed: ['Lucknow', 'Gomti Nagar', 'Hazratganj', 'Uttar Pradesh'],
             hasOfferCatalog: {
               '@type': 'OfferCatalog',
               name: 'Lucknow Website Development',

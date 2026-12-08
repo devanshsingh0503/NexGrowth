@@ -2,32 +2,35 @@ import type { Metadata } from 'next';
 import ServicePageTemplate from '@/components/ServicePageTemplate';
 
 export const metadata: Metadata = {
-  title: 'Website Development Company in Ghaziabad | Custom Web Design | NexGrowth',
-  description: 'Looking for a website development company in Ghaziabad? NexGrowth builds fast, responsive websites for manufacturers and logistics firms in Sahibabad.',
+  title: 'Website Development Company in Ghaziabad | NexGrowth',
+  description:
+    'Custom B2B & industrial websites in Ghaziabad. Fast, mobile-first Next.js portals for Sahibabad, Kavi Nagar, Indirapuram & Raj Nagar firms.',
   alternates: {
     canonical: 'https://nexgrowth.in/services/web-development/ghaziabad',
   },
   openGraph: {
-    title: 'Website Development Company in Ghaziabad | Custom Web Design | NexGrowth',
-    description: 'Looking for a website development company in Ghaziabad? NexGrowth builds fast, responsive websites for manufacturers and logistics firms in Sahibabad.',
+    title: 'Website Development Company in Ghaziabad | NexGrowth',
+    description:
+      'Custom B2B & industrial websites in Ghaziabad. Fast, mobile-first Next.js portals for Sahibabad, Kavi Nagar, Indirapuram & Raj Nagar firms.',
     url: 'https://nexgrowth.in/services/web-development/ghaziabad',
     siteName: 'NexGrowth',
     images: [
       {
-        url: '/icon.png',
-        width: 512,
-        height: 512,
+        url: '/og-image.png',
+        width: 1200,
+        height: 630,
         alt: 'Website Development Company in Ghaziabad',
       },
     ],
-    locale: 'en_US',
+    locale: 'en_IN',
     type: 'website',
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Website Development Company in Ghaziabad | Custom Web Design | NexGrowth',
-    description: 'Looking for a website development company in Ghaziabad? NexGrowth builds fast, responsive websites for manufacturers and logistics firms in Sahibabad.',
-    images: ['/icon.png'],
+    title: 'Website Development Company in Ghaziabad | NexGrowth',
+    description:
+      'Custom B2B & industrial websites in Ghaziabad engineered with Next.js for speed & local Google visibility.',
+    images: ['/og-image.png'],
     creator: '@nexgrowth',
   },
 };
@@ -89,11 +92,13 @@ export default function GhaziabadWebDevelopmentPage() {
             '@type': 'Service',
             serviceType: 'Website Development Services in Ghaziabad',
             provider: {
-              '@type': 'LocalBusiness',
-              name: 'NexGrowth Ghaziabad',
-              url: 'https://nexgrowth.in/services/web-development/ghaziabad',
+              '@type': 'ProfessionalService',
+              name: 'NexGrowth',
+              url: 'https://nexgrowth.in',
+              telephone: '+918052731617',
+              email: 'devanshnexgrowth@gmail.com',
             },
-            areaServed: 'Ghaziabad, Uttar Pradesh, India',
+            areaServed: ['Ghaziabad', 'Sahibabad Industrial Area', 'Kavi Nagar', 'Indirapuram', 'Vaishali', 'Raj Nagar', 'Delhi NCR'],
             hasOfferCatalog: {
               '@type': 'OfferCatalog',
               name: 'Ghaziabad Website Development',
@@ -150,10 +155,10 @@ export default function GhaziabadWebDevelopmentPage() {
       whyChooseContent={
         <>
           <p style={{ marginBottom: '1.25rem' }}>
-            Ghaziabad serves as a massive industrial and manufacturing node in the National Capital Region. Heavy industries, supply chain providers, and logistics companies in Sahibabad and Kavi Nagar need customized web interfaces to automate client scheduling, manage quote requests, and display operations.
+            Ghaziabad serves as a massive industrial and manufacturing node in the National Capital Region. Heavy industries, supply chain providers, and logistics companies in Sahibabad, Kavi Nagar, and Loni—alongside growing clinics and B2B firms in Indirapuram, Vaishali, and Raj Nagar—need fast, customized web interfaces to capture quote requests and display product specifications clearly.
           </p>
-          <p>
-            NexGrowth meets this need by developing dedicated web apps. We prioritize backend database speed and mobile accessibility so that industrial coordinators can access shipping charts and client files on the go.
+          <p style={{ marginBottom: '1.25rem' }}>
+            NexGrowth builds dedicated Next.js websites and B2B web applications tailored for mobile accessibility and instant PageSpeed performance. Paired with our <a href="/services/seo/ghaziabad" style={{ textDecoration: 'underline', fontWeight: 600 }}>Ghaziabad SEO services</a> and <a href="/services/software-development/ghaziabad" style={{ textDecoration: 'underline', fontWeight: 600 }}>custom software engineering in Ghaziabad</a>, your website becomes a reliable inbound lead system rather than a static brochure.
           </p>
         </>
       }

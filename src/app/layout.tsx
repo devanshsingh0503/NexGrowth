@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import './globals.css';
 import SmoothScroll from '@/components/SmoothScroll';
+import WhatsAppFloat from '@/components/WhatsAppFloat';
 import { Space_Grotesk, PT_Serif, Oswald, Inter } from 'next/font/google';
 import { GoogleAnalytics } from '@next/third-parties/google';
 
@@ -56,6 +57,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     <html lang="en" className={`${spaceGrotesk.variable} ${ptSerif.variable} ${oswald.variable} ${inter.variable}`}>
       <body>
         <SmoothScroll>{children}</SmoothScroll>
+        <WhatsAppFloat />
         {gaId && <GoogleAnalytics gaId={gaId} />}
       </body>
     </html>

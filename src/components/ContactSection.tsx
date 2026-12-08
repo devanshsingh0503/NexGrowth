@@ -3,6 +3,7 @@
 import { useState, useEffect, useRef } from 'react';
 import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
+import { trackEvent } from '@/lib/analytics';
 
 export default function ContactSection() {
   const sectionRef = useRef<HTMLElement>(null);
@@ -94,6 +95,10 @@ export default function ContactSection() {
         throw new Error(data.error || 'Failed to submit proposal.');
       }
 
+      trackEvent('generate_lead', {
+        project_type: form.projectType,
+        engagement_scope: form.budget,
+      });
       setSubmitted(true);
       setForm({
         name: '',

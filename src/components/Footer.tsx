@@ -17,19 +17,21 @@ export default function Footer() {
 
   const locations = [
     { name: 'Web Dev Ghaziabad', href: '/services/web-development/ghaziabad' },
-    { name: 'Web Dev Noida', href: '/services/web-development/noida' },
-    { name: 'Web Dev Delhi NCR', href: '/services/web-development/delhi' },
-    { name: 'Software Dev Noida', href: '/services/software-development/noida' },
+    { name: 'Software Dev Ghaziabad', href: '/services/software-development/ghaziabad' },
     { name: 'SEO Services Ghaziabad', href: '/services/seo/ghaziabad' },
+    { name: 'Web Dev Noida', href: '/services/web-development/noida' },
+    { name: 'Software Dev Noida', href: '/services/software-development/noida' },
+    { name: 'Web Dev Delhi NCR', href: '/services/web-development/delhi' },
+    { name: 'Web Dev Lucknow', href: '/services/web-development/lucknow' },
   ];
 
   const company = [
-    { name: 'About Us', href: '#services' },
-    { name: 'Execution Process', href: '#process' },
-    { name: 'Selected Work', href: '#work' },
-    { name: 'Packages & Scope', href: '#packages' },
-    { name: 'Request a Quote', href: '#contact' },
-    { name: 'FAQ', href: '#faq' },
+    { name: 'About NexGrowth', href: '/about' },
+    { name: 'Execution Process', href: '/#process' },
+    { name: 'Selected Work', href: '/#work' },
+    { name: 'Packages & Scope', href: '/#packages' },
+    { name: 'Request a Quote', href: '/contact' },
+    { name: 'FAQ', href: '/#faq' },
     { name: 'Blog & Articles', href: '/blog' },
   ];
 
@@ -121,6 +123,29 @@ export default function Footer() {
               >
                 +91 8052731617
               </a>
+              <a
+                href="https://wa.me/918052731617?text=Hi%20NexGrowth%2C%20I%20would%20like%20to%20discuss%20a%20project."
+                target="_blank"
+                rel="noopener noreferrer"
+                style={{
+                  fontFamily: 'var(--font-inter), Inter, sans-serif',
+                  fontSize: '0.875rem',
+                  color: '#e5ff3d',
+                  marginTop: '0.25rem',
+                }}
+              >
+                Chat on WhatsApp ↗
+              </a>
+              <p
+                style={{
+                  fontFamily: 'var(--font-inter), Inter, sans-serif',
+                  fontSize: '0.8125rem',
+                  color: 'rgba(244, 242, 234, 0.5)',
+                  marginTop: '0.5rem',
+                }}
+              >
+                Serving Ghaziabad, Noida, Delhi NCR &amp; India
+              </p>
             </div>
           </div>
 

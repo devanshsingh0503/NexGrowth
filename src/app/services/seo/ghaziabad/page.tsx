@@ -2,8 +2,9 @@ import type { Metadata } from 'next';
 import ServicePageTemplate from '@/components/ServicePageTemplate';
 
 export const metadata: Metadata = {
-  title: 'SEO Services in Ghaziabad | Digital Marketing Agency | NexGrowth',
-  description: 'Top SEO services and digital marketing agency in Ghaziabad. We help manufacturers, traders, and local businesses in Sahibabad, Raj Nagar, and Indirapuram rank #1 on Google and capture local leads.',
+  title: 'SEO Agency & Services in Ghaziabad | NexGrowth',
+  description:
+    'Rank higher in Ghaziabad & Delhi NCR searches. Technical SEO audits, Google Business Profile optimization, and local lead generation for businesses.',
   alternates: {
     canonical: 'https://nexgrowth.in/services/seo/ghaziabad',
   },
@@ -15,13 +16,20 @@ export const metadata: Metadata = {
     'Website SEO Indirapuram Vaishali Raj Nagar Ghaziabad',
   ],
   openGraph: {
-    title: 'SEO Services in Ghaziabad | Digital Marketing Agency | NexGrowth',
+    title: 'SEO Agency & Services in Ghaziabad | NexGrowth',
     description: 'Data-driven SEO, Google Business Profile optimization, and local search growth for businesses in Ghaziabad.',
     url: 'https://nexgrowth.in/services/seo/ghaziabad',
     siteName: 'NexGrowth',
-    images: [{ url: '/icon.png', width: 512, height: 512, alt: 'SEO Services Ghaziabad' }],
+    images: [{ url: '/og-image.png', width: 1200, height: 630, alt: 'SEO Services Ghaziabad' }],
     locale: 'en_IN',
     type: 'website',
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'SEO Agency & Services in Ghaziabad | NexGrowth',
+    description: 'Technical SEO, Google Business Profile optimization & local lead generation in Ghaziabad.',
+    images: ['/og-image.png'],
+    creator: '@nexgrowth',
   },
 };
 
@@ -70,20 +78,28 @@ export default function GhaziabadSEOPage() {
             '@type': 'Service',
             serviceType: 'Search Engine Optimization and Digital Marketing in Ghaziabad',
             provider: {
-              '@type': 'LocalBusiness',
-              name: 'NexGrowth Ghaziabad',
-              url: 'https://nexgrowth.in/services/seo/ghaziabad',
+              '@type': 'ProfessionalService',
+              name: 'NexGrowth',
+              url: 'https://nexgrowth.in',
               telephone: '+918052731617',
               email: 'devanshnexgrowth@gmail.com',
-              address: {
-                '@type': 'PostalAddress',
-                addressLocality: 'Ghaziabad',
-                addressRegion: 'Uttar Pradesh',
-                addressCountry: 'IN',
-              },
             },
             areaServed: ['Ghaziabad', 'Sahibabad Industrial Area', 'Indirapuram', 'Vaishali', 'Raj Nagar Extension', 'Delhi NCR'],
             description: 'Professional SEO services, Google Business Profile local search optimization, and digital marketing in Ghaziabad, Uttar Pradesh.',
+          }),
+        }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify({
+            '@context': 'https://schema.org',
+            '@type': 'FAQPage',
+            mainEntity: faqs.map((faq) => ({
+              '@type': 'Question',
+              name: faq.q,
+              acceptedAnswer: { '@type': 'Answer', text: faq.a },
+            })),
           }),
         }}
       />
@@ -143,7 +159,7 @@ export default function GhaziabadSEOPage() {
         title: 'Find out why your website isn’t ranking in Ghaziabad.',
         desc: 'Request a free, no-obligation technical SEO audit. We will identify indexing errors and outline a realistic keyword ranking strategy.',
         buttonText: 'Claim Free SEO Audit',
-        buttonHref: '#contact',
+        buttonHref: '/contact',
       }}
       techTitle="SEO & Analytics Stack"
       techIntro="We use industry-standard SEO and diagnostic tools to ensure accurate data."
@@ -164,7 +180,7 @@ export default function GhaziabadSEOPage() {
         title: 'Ready to turn Google into your #1 client acquisition channel?',
         desc: 'Speak with our SEO strategists to discuss your target market, review competitors, and build a customized ranking plan.',
         buttonText: 'Schedule Strategy Session',
-        buttonHref: '#contact',
+        buttonHref: '/contact',
       }}
       schemaScripts={schemaScripts}
     />

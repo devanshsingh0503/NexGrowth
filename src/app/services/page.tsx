@@ -5,32 +5,35 @@ import Footer from '@/components/Footer';
 import BookCallModal from '@/components/BookCallModal';
 
 export const metadata: Metadata = {
-  title: 'Digital Marketing Agency | B2B Services | NexGrowth',
-  description: 'Explore NexGrowth capabilities. We design and engineer custom website development, SaaS web applications, technical SEO, PPC, and organic social marketing.',
+  title: 'B2B Web, SaaS & Digital Marketing Services | NexGrowth',
+  description:
+    'Explore NexGrowth services: Next.js website development, SaaS apps, Shopify stores, website redesign, technical SEO, and Google & Meta Ads growth.',
   alternates: {
     canonical: 'https://nexgrowth.in/services',
   },
   openGraph: {
-    title: 'Digital Marketing Agency | B2B Services | NexGrowth',
-    description: 'Explore NexGrowth capabilities. We design and engineer custom website development, SaaS web applications, technical SEO, PPC, and organic social marketing.',
+    title: 'B2B Web, SaaS & Digital Marketing Services | NexGrowth',
+    description:
+      'Explore NexGrowth services: Next.js website development, SaaS apps, Shopify stores, website redesign, technical SEO, and Google & Meta Ads growth.',
     url: 'https://nexgrowth.in/services',
     siteName: 'NexGrowth',
     images: [
       {
-        url: '/icon.png',
-        width: 512,
-        height: 512,
+        url: '/og-image.png',
+        width: 1200,
+        height: 630,
         alt: 'NexGrowth Services Overview',
       },
     ],
-    locale: 'en_US',
+    locale: 'en_IN',
     type: 'website',
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Digital Marketing Agency | B2B Services | NexGrowth',
-    description: 'Explore NexGrowth capabilities. We design and engineer custom website development, SaaS web applications, technical SEO, PPC, and organic social marketing.',
-    images: ['/icon.png'],
+    title: 'B2B Web, SaaS & Digital Marketing Services | NexGrowth',
+    description:
+      'Explore NexGrowth services: Next.js website development, SaaS apps, Shopify stores, website redesign, technical SEO & PPC.',
+    images: ['/og-image.png'],
     creator: '@nexgrowth',
   },
 };
@@ -330,6 +333,63 @@ export default function ServicesDirectoryPage() {
                 </div>
               </Link>
             ))}
+          </div>
+
+          {/* Regional Delhi NCR & UP Service Hubs (Internal Linking) */}
+          <div
+            style={{
+              backgroundColor: '#ffffff',
+              borderRadius: '24px',
+              border: '1px solid rgba(23, 25, 22, 0.08)',
+              padding: 'clamp(2rem, 4vw, 3rem)',
+              marginBottom: '4rem',
+            }}
+          >
+            <h2 className="font-display" style={{ fontSize: '2rem', color: '#171916', marginBottom: '0.75rem' }}>
+              Regional Service Hubs Across Delhi NCR &amp; Uttar Pradesh
+            </h2>
+            <p
+              style={{
+                fontFamily: 'var(--font-inter), Inter, sans-serif',
+                fontSize: '1rem',
+                color: '#50534b',
+                marginBottom: '1.75rem',
+                lineHeight: 1.6,
+              }}
+            >
+              Explore dedicated regional capabilities tailored to industrial, startup, and B2B hubs:
+            </p>
+            <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(240px, 1fr))', gap: '1rem' }}>
+              {[
+                { name: 'Website Development in Ghaziabad', href: '/services/web-development/ghaziabad' },
+                { name: 'Software Development in Ghaziabad', href: '/services/software-development/ghaziabad' },
+                { name: 'SEO Services in Ghaziabad', href: '/services/seo/ghaziabad' },
+                { name: 'Website Development in Noida', href: '/services/web-development/noida' },
+                { name: 'Software Development in Noida', href: '/services/software-development/noida' },
+                { name: 'Website Development in Delhi NCR', href: '/services/web-development/delhi' },
+                { name: 'Website Development in Lucknow', href: '/services/web-development/lucknow' },
+              ].map((loc) => (
+                <Link
+                  key={loc.href}
+                  href={loc.href}
+                  style={{
+                    padding: '1rem 1.25rem',
+                    borderRadius: '14px',
+                    backgroundColor: '#f4f2ea',
+                    border: '1px solid rgba(23, 25, 22, 0.08)',
+                    display: 'flex',
+                    alignItems: 'center',
+                    justifyContent: 'space-between',
+                    fontWeight: 600,
+                    fontSize: '0.9rem',
+                    color: '#171916',
+                  }}
+                >
+                  <span>{loc.name}</span>
+                  <span>→</span>
+                </Link>
+              ))}
+            </div>
           </div>
 
           {/* Bottom Call to Action Card */}

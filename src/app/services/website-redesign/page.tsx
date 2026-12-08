@@ -2,8 +2,9 @@ import type { Metadata } from 'next';
 import ServicePageTemplate from '@/components/ServicePageTemplate';
 
 export const metadata: Metadata = {
-  title: 'Website Redesign Company in India | Revamp & Modernize | NexGrowth',
-  description: 'Leading website redesign company in India. Transform slow, outdated websites into high-speed, modern Next.js digital platforms with zero loss in SEO rankings.',
+  title: 'Website Redesign Company in India | Revamp | NexGrowth',
+  description:
+    'Upgrade slow templates into fast Next.js digital platforms with zero SEO ranking loss. Full 301 redirect mapping, modern UX, and 95+ speed scores.',
   alternates: {
     canonical: 'https://nexgrowth.in/services/website-redesign',
   },
@@ -15,13 +16,20 @@ export const metadata: Metadata = {
     'WordPress to Next.js migration India',
   ],
   openGraph: {
-    title: 'Website Redesign Company in India | NexGrowth',
+    title: 'Website Redesign Company in India | Revamp | NexGrowth',
     description: 'Transform outdated websites into fast, modern, high-converting platforms with zero SEO ranking loss.',
     url: 'https://nexgrowth.in/services/website-redesign',
     siteName: 'NexGrowth',
-    images: [{ url: '/icon.png', width: 512, height: 512, alt: 'Website Redesign Company India' }],
+    images: [{ url: '/og-image.png', width: 1200, height: 630, alt: 'Website Redesign Company India' }],
     locale: 'en_IN',
     type: 'website',
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Website Redesign Company in India | Revamp | NexGrowth',
+    description: 'Modernize slow websites into high-speed Next.js platforms with zero loss in Google rankings.',
+    images: ['/og-image.png'],
+    creator: '@nexgrowth',
   },
 };
 
@@ -80,6 +88,20 @@ export default function WebsiteRedesignPage() {
           }),
         }}
       />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify({
+            '@context': 'https://schema.org',
+            '@type': 'FAQPage',
+            mainEntity: faqs.map((faq) => ({
+              '@type': 'Question',
+              name: faq.q,
+              acceptedAnswer: { '@type': 'Answer', text: faq.a },
+            })),
+          }),
+        }}
+      />
     </>
   );
 
@@ -135,7 +157,7 @@ export default function WebsiteRedesignPage() {
         title: 'Is your current website holding your business back?',
         desc: 'Request a free website redesign audit. We will review your current site, identify performance issues, and present an upgrade plan.',
         buttonText: 'Request Redesign Audit',
-        buttonHref: '#contact',
+        buttonHref: '/contact',
       }}
       techTitle="Modern Frameworks We Use"
       techIntro="We rebuild websites using the same cutting-edge tech stack powering the world’s top digital products."
@@ -156,7 +178,7 @@ export default function WebsiteRedesignPage() {
         title: 'Ready for a website that reflects your company’s true caliber?',
         desc: 'Speak directly with our technical team to plan your redesign without risking your current rankings.',
         buttonText: 'Schedule Redesign Consultation',
-        buttonHref: '#contact',
+        buttonHref: '/contact',
       }}
       schemaScripts={schemaScripts}
     />

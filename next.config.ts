@@ -11,6 +11,21 @@ const nextConfig: NextConfig = {
       { protocol: "https", hostname: "**.prismic.io" },
     ],
   },
+  async redirects() {
+    return [
+      {
+        source: "/:path*",
+        has: [
+          {
+            type: "host",
+            value: "www.nexgrowth.in",
+          },
+        ],
+        destination: "https://nexgrowth.in/:path*",
+        permanent: true,
+      },
+    ];
+  },
 };
 
 export default nextConfig;

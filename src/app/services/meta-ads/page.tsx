@@ -2,32 +2,35 @@ import type { Metadata } from 'next';
 import ServicePageTemplate from '@/components/ServicePageTemplate';
 
 export const metadata: Metadata = {
-  title: 'Facebook Ads Agency | Meta Ads Management | NexGrowth',
-  description: 'Acquire B2B clients with NexGrowth. As a premier Facebook Ads agency, we specialize in Meta Ads management and Instagram Ads expert creatives that scale ROAS.',
+  title: 'Meta Ads & Facebook Ads Agency India | NexGrowth',
+  description:
+    'Scale qualified leads with targeted Meta Ads, Instagram creative funnels, retargeting, and server-side Conversion API tracking built by NexGrowth.',
   alternates: {
     canonical: 'https://nexgrowth.in/services/meta-ads',
   },
   openGraph: {
-    title: 'Facebook Ads Agency | Meta Ads Management | NexGrowth',
-    description: 'Acquire B2B clients with NexGrowth. As a premier Facebook Ads agency, we specialize in Meta Ads management and Instagram Ads expert creatives that scale ROAS.',
+    title: 'Meta Ads & Facebook Ads Agency India | NexGrowth',
+    description:
+      'Scale qualified leads with targeted Meta Ads, Instagram creative funnels, retargeting, and server-side Conversion API tracking built by NexGrowth.',
     url: 'https://nexgrowth.in/services/meta-ads',
     siteName: 'NexGrowth',
     images: [
       {
-        url: '/icon.png',
-        width: 512,
-        height: 512,
-        alt: 'Facebook Ads Agency Services',
+        url: '/og-image.png',
+        width: 1200,
+        height: 630,
+        alt: 'Facebook & Meta Ads Agency Services',
       },
     ],
-    locale: 'en_US',
+    locale: 'en_IN',
     type: 'website',
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Facebook Ads Agency | Meta Ads Management | NexGrowth',
-    description: 'Acquire B2B clients with NexGrowth. As a premier Facebook Ads agency, we specialize in Meta Ads management and Instagram Ads expert creatives that scale ROAS.',
-    images: ['/icon.png'],
+    title: 'Meta Ads & Facebook Ads Agency India | NexGrowth',
+    description:
+      'Meta Ads management, Instagram creative testing & server-side CAPI conversion tracking by NexGrowth.',
+    images: ['/og-image.png'],
     creator: '@nexgrowth',
   },
 };
