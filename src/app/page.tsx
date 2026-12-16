@@ -94,7 +94,7 @@ export default function Page() {
                 addressCountry: 'IN',
               },
               sameAs: [
-                'https://linkedin.com/company/nexgrowth',
+                'https://www.linkedin.com/company/nexgrowth1122/',
                 'https://twitter.com/nexgrowth',
                 'https://instagram.com/nexgrowth',
               ],
@@ -200,7 +200,7 @@ export default function Page() {
               url: 'https://nexgrowth.in',
               logo: 'https://nexgrowth.in/icon.png',
               sameAs: [
-                'https://linkedin.com/company/nexgrowth',
+                'https://www.linkedin.com/company/nexgrowth1122/',
                 'https://twitter.com/nexgrowth',
                 'https://instagram.com/nexgrowth',
               ],

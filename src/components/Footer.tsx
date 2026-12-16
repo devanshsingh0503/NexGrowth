@@ -41,7 +41,7 @@ export default function Footer() {
   ];
 
   const socials = [
-    { name: 'LinkedIn', href: 'https://linkedin.com/company/nexgrowth' },
+    { name: 'LinkedIn', href: 'https://www.linkedin.com/company/nexgrowth1122/' },
     { name: 'Twitter / X', href: 'https://twitter.com/nexgrowth' },
     { name: 'Instagram', href: 'https://instagram.com/nexgrowth' },
   ];
