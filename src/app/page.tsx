@@ -96,7 +96,7 @@ export default function Page() {
               sameAs: [
                 'https://www.linkedin.com/company/nexgrowth1122/',
                 'https://twitter.com/nexgrowth',
-                'https://instagram.com/nexgrowth',
+                'https://www.instagram.com/nexgrowth.studio/',
               ],
               areaServed: ['Ghaziabad', 'Noida', 'Delhi NCR', 'India', 'Worldwide'],
               aggregateRating: {
@@ -202,7 +202,7 @@ export default function Page() {
               sameAs: [
                 'https://www.linkedin.com/company/nexgrowth1122/',
                 'https://twitter.com/nexgrowth',
-                'https://instagram.com/nexgrowth',
+                'https://www.instagram.com/nexgrowth.studio/',
               ],
             },
             {
