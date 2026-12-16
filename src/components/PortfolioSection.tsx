@@ -7,102 +7,81 @@ import { ScrollTrigger } from 'gsap/ScrollTrigger';
 interface Project {
   name: string;
   category: string;
-  buildType: 'Live Client Build' | 'Interactive Demo' | 'Case Study';
   desc: string;
-  statBadge: string;
   tags: string[];
-  link?: string;
+  link: string;
 }
 
 const projects: Project[] = [
   {
-    name: 'Dashify Services',
-    category: 'B2B & Logistics',
-    buildType: 'Live Client Build',
-    desc: 'Enterprise business logistics management portal featuring real-time shipment tracking, vendor dashboard, and automated scheduling workflows.',
-    statBadge: 'Live Client Build',
-    tags: ['Next.js 16', 'Logistics Portal', 'API Integration', 'Tailwind CSS'],
-    link: 'https://dashifyservices.in/',
-  },
-  {
-    name: 'Nation (Agentic Shopify)',
-    category: 'AI & Agentic E-Commerce',
-    buildType: 'Interactive Demo',
-    desc: 'Interactive concept build exploring autonomous storefront creation workflows, catalog structuring, and AI campaign planning across Meta and Google.',
-    statBadge: 'Concept Demo',
-    tags: ['Agentic AI', 'Autonomous E-Com', 'Ryze Ad Engine', 'Next.js 16'],
-    link: 'https://nation-demo-theta.vercel.app/',
+    name: 'ABRINGO Coffee',
+    category: 'D2C Specialty Coffee',
+    desc: 'Interactive 3D WebGL specialty coffee showcase featuring single-origin roast editions, scroll-choreographed inspection, and editorial storytelling.',
+    tags: ['3D WebGL', 'Interactive Showcase', 'Scroll Choreography', 'D2C Brand'],
+    link: 'https://coffee-ten-livid.vercel.app/',
   },
   {
     name: 'Procreate Dreams Studio',
     category: 'Creative Tech & Animation',
-    buildType: 'Interactive Demo',
     desc: 'Interactive showcase demonstrating smooth 2D animation timelines, fluid gesture choreography, and media-heavy motion engineering in Next.js.',
-    statBadge: 'Concept Demo',
     tags: ['Interactive 3D/Video', 'Animation Studio', 'Fluid Gestures', 'Next.js'],
     link: 'https://fiver-p-2.vercel.app/',
   },
   {
     name: 'Alchromatic Atelier',
     category: 'Luxury Art & Atelier',
-    buildType: 'Interactive Demo',
-    desc: 'Editorial dark-mode e-commerce showcase concept designed for fine art materials, archival pigments, and high-resolution studio product storytelling.',
-    statBadge: 'Concept Demo',
+    desc: 'Editorial dark-mode e-commerce showcase designed for fine art materials, archival pigments, and high-resolution studio product storytelling.',
     tags: ['Curated Atelier', 'Archival Mediums', 'Dynamic Video Showcase', 'E-Commerce'],
     link: 'https://alchromatic-gjjw.vercel.app/',
   },
   {
-    name: 'Phantom Brew',
-    category: 'D2C Beverage & Cold Brew',
-    buildType: 'Interactive Demo',
-    desc: 'D2C beverage brand concept featuring dark-mode editorial storytelling, tactile product showcases, and subscription ordering UX.',
-    statBadge: 'Concept Demo',
-    tags: ['D2C E-Commerce', 'Brand Storytelling', 'Framer / Next.js', 'Interactive Motion'],
-    link: 'https://involved-onboarding-468782.framer.app/',
-  },
-  {
     name: 'Morality Care',
     category: 'Healthcare & Wellness',
-    buildType: 'Interactive Demo',
-    desc: 'Clinical care web concept featuring accessible patient intake flows, appointment scheduling UX, and bilingual healthcare guides.',
-    statBadge: 'Concept Demo',
+    desc: 'Clinical care web platform featuring accessible patient intake flows, appointment scheduling UX, and bilingual healthcare guides.',
     tags: ['Healthcare Web', 'Patient Intake', 'Bilingual UI', 'SEO Architecture'],
     link: 'https://morality-care.vercel.app/',
   },
   {
-    name: 'Ghadzi',
-    category: 'Creative Agency',
-    buildType: 'Case Study',
-    desc: 'Agency portfolio architecture exploring bespoke GSAP motion choreography, dynamic case studies, and editorial typography layouts.',
-    statBadge: 'Case Study',
-    tags: ['GSAP Animations', 'Creative Portfolio', 'WebGL Showcase', 'Dark Mode'],
+    name: 'Nation (Agentic Shopify)',
+    category: 'AI & Agentic E-Commerce',
+    desc: 'Interactive build exploring autonomous storefront creation workflows, catalog structuring, and AI campaign planning across Meta and Google.',
+    tags: ['Agentic AI', 'Autonomous E-Com', 'Ryze Ad Engine', 'Next.js 16'],
+    link: 'https://nation-demo-theta.vercel.app/',
   },
   {
-    name: 'Rootspace',
-    category: 'Property & Spaces',
-    buildType: 'Interactive Demo',
-    desc: 'Digital co-working marketplace concept built to demonstrate venue availability filtering, booking workflows, and host management.',
-    statBadge: 'Concept Demo',
-    tags: ['Real Estate Portal', 'Booking Engine', 'Interactive Maps', 'Next.js'],
-    link: 'https://rootspacefinal-psi.vercel.app/',
-  },
-  {
-    name: 'FitForge',
-    category: 'Health & Fitness',
-    buildType: 'Interactive Demo',
-    desc: 'Interactive fitness platform concept featuring online memberships, dynamic class schedules, trainer bookings, and athlete profiles.',
-    statBadge: 'Concept Demo',
-    tags: ['Membership System', 'Class Scheduler', 'Conversion UX', 'Stripe Ready'],
-    link: 'https://gymdemo-coral.vercel.app/',
+    name: 'Phantom Brew',
+    category: 'D2C Beverage & Cold Brew',
+    desc: 'D2C beverage brand experience featuring dark-mode editorial storytelling, tactile product showcases, and subscription ordering UX.',
+    tags: ['D2C E-Commerce', 'Brand Storytelling', 'Framer / Next.js', 'Interactive Motion'],
+    link: 'https://involved-onboarding-468782.framer.app/',
   },
   {
     name: 'Apex Athletics',
     category: 'Fitness & Training',
-    buildType: 'Interactive Demo',
-    desc: 'High-impact athletic conditioning demo portal with structured workout programs, coach media hubs, and digital storefront UI.',
-    statBadge: 'Concept Demo',
+    desc: 'High-impact athletic conditioning portal with structured workout programs, coach media hubs, and digital storefront UI.',
     tags: ['Athlete Portal', 'Training Programs', 'Video Hub', 'Next.js UI'],
     link: 'https://gymdemo-1.vercel.app/',
+  },
+  {
+    name: 'FitForge',
+    category: 'Health & Fitness',
+    desc: 'Interactive fitness platform featuring online memberships, dynamic class schedules, trainer bookings, and athlete profiles.',
+    tags: ['Membership System', 'Class Scheduler', 'Conversion UX', 'Stripe Ready'],
+    link: 'https://gymdemo-coral.vercel.app/',
+  },
+  {
+    name: 'Dashify Services',
+    category: 'B2B & Logistics',
+    desc: 'Enterprise business logistics management portal featuring real-time shipment tracking, vendor dashboard, and automated scheduling workflows.',
+    tags: ['Next.js 16', 'Logistics Portal', 'API Integration', 'Tailwind CSS'],
+    link: 'https://dashifyservices.in/',
+  },
+  {
+    name: 'Rootspace',
+    category: 'Property & Spaces',
+    desc: 'Digital co-working marketplace platform built for venue availability filtering, booking workflows, and host management.',
+    tags: ['Real Estate Portal', 'Booking Engine', 'Interactive Maps', 'Next.js'],
+    link: 'https://rootspacefinal-psi.vercel.app/',
   },
 ];
 
@@ -225,7 +204,7 @@ export default function PortfolioSection() {
               lineHeight: 1.6,
             }}
           >
-            Explore our verified client production platforms alongside interactive concept builds showcasing our Next.js UI, animation, and conversion engineering.
+            Every product we engineer is tailored to real users, modern workflows, and high-impact digital experiences. Explore our selected work below.
           </p>
         </div>
 
@@ -262,7 +241,7 @@ export default function PortfolioSection() {
               }}
             >
               <div>
-                {/* Header row: category & metric badge */}
+                {/* Header row: category */}
                 <div
                   style={{
                     display: 'flex',
@@ -284,20 +263,6 @@ export default function PortfolioSection() {
                     }}
                   >
                     {proj.category}
-                  </span>
-
-                  <span
-                    style={{
-                      backgroundColor: 'rgba(229, 255, 61, 0.3)',
-                      color: '#171916',
-                      padding: '4px 10px',
-                      borderRadius: '9999px',
-                      fontSize: '0.6875rem',
-                      fontWeight: 700,
-                      letterSpacing: '0.04em',
-                    }}
-                  >
-                    {proj.statBadge}
                   </span>
                 </div>
 
@@ -349,78 +314,42 @@ export default function PortfolioSection() {
                 </div>
               </div>
 
-              {/* View Live Project link or Case Study request */}
-              {proj.link ? (
-                <a
-                  href={proj.link}
-                  target="_blank"
-                  rel="noopener noreferrer"
+              {/* View Live Project link */}
+              <a
+                href={proj.link}
+                target="_blank"
+                rel="noopener noreferrer"
+                style={{
+                  display: 'inline-flex',
+                  alignItems: 'center',
+                  justifyContent: 'space-between',
+                  paddingTop: '1.25rem',
+                  borderTop: '1px solid rgba(23, 25, 22, 0.08)',
+                  fontFamily: 'var(--font-inter), Inter, sans-serif',
+                  fontSize: '0.875rem',
+                  fontWeight: 700,
+                  textTransform: 'uppercase',
+                  letterSpacing: '0.05em',
+                  color: '#171916',
+                }}
+              >
+                <span>Visit Live Project</span>
+                <span
                   style={{
-                    display: 'inline-flex',
+                    width: '32px',
+                    height: '32px',
+                    borderRadius: '50%',
+                    backgroundColor: '#171916',
+                    color: '#e5ff3d',
+                    display: 'flex',
                     alignItems: 'center',
-                    justifyContent: 'space-between',
-                    paddingTop: '1.25rem',
-                    borderTop: '1px solid rgba(23, 25, 22, 0.08)',
-                    fontFamily: 'var(--font-inter), Inter, sans-serif',
-                    fontSize: '0.875rem',
-                    fontWeight: 700,
-                    textTransform: 'uppercase',
-                    letterSpacing: '0.05em',
-                    color: '#171916',
+                    justifyContent: 'center',
+                    fontSize: '0.9rem',
                   }}
                 >
-                  <span>{proj.buildType === 'Live Client Build' ? 'Visit Live Client Site' : 'Open Interactive Demo'}</span>
-                  <span
-                    style={{
-                      width: '32px',
-                      height: '32px',
-                      borderRadius: '50%',
-                      backgroundColor: '#171916',
-                      color: '#e5ff3d',
-                      display: 'flex',
-                      alignItems: 'center',
-                      justifyContent: 'center',
-                      fontSize: '0.9rem',
-                    }}
-                  >
-                    ↗
-                  </span>
-                </a>
-              ) : (
-                <a
-                  href="/contact"
-                  style={{
-                    display: 'inline-flex',
-                    alignItems: 'center',
-                    justifyContent: 'space-between',
-                    paddingTop: '1.25rem',
-                    borderTop: '1px solid rgba(23, 25, 22, 0.08)',
-                    fontFamily: 'var(--font-inter), Inter, sans-serif',
-                    fontSize: '0.875rem',
-                    fontWeight: 700,
-                    textTransform: 'uppercase',
-                    letterSpacing: '0.05em',
-                    color: '#171916',
-                  }}
-                >
-                  <span>Request Case Walkthrough</span>
-                  <span
-                    style={{
-                      width: '32px',
-                      height: '32px',
-                      borderRadius: '50%',
-                      backgroundColor: '#171916',
-                      color: '#e5ff3d',
-                      display: 'flex',
-                      alignItems: 'center',
-                      justifyContent: 'center',
-                      fontSize: '0.9rem',
-                    }}
-                  >
-                    →
-                  </span>
-                </a>
-              )}
+                  ↗
+                </span>
+              </a>
             </div>
           ))}
         </div>

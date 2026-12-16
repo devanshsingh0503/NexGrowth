@@ -58,7 +58,7 @@ export default function FounderAndStats() {
         const counter = { val1: 0, val2: 0, val3: 0, val4: 2.8 };
 
         gsap.to(counter, {
-          val1: 50,
+          val1: 25,
           val2: 3,
           val3: 100,
           val4: 1.2,
@@ -218,7 +218,7 @@ export default function FounderAndStats() {
                   marginBottom: '0.5rem',
                 }}
               >
-                50+
+                25+
               </span>
               <span
                 style={{
